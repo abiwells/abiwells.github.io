@@ -1,0 +1,62 @@
+<!DOCTYPE HTML> 
+<html lang = "en">
+
+    <head> 
+        <meta charset = "utf-8" />
+        <meta 
+            name = "viewport" 
+            content = "width=device-width, 
+            initial-scale=1, shrink-to-fit=no"
+            />
+        <link rel="stylesheet" href="../css/styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+        <title>Assignment 5 Website COMP 126</title> 
+    </head>
+
+    <body>
+    <div class="contactbackground">
+        <nav>
+            <div class="left-side">
+                <img src="../images/logo.png" alt="Logo" class="logo">
+            </div>
+            <div class="right-side">
+                <ul class="navbar">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../html/options.html">Options</a></li>
+                    <li><a href="../html/contact.html">Order</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <div class="formcontainer">
+            <h1>CONTACT US</h1>
+            <form id="contact-form">
+                <p>Ready to design your bouquet? Tell us what you are looking for and we will contact you with more details.</p>
+                <label for="name"> Name </label>
+                <div class="name">
+                    <input type="text" id="name" name="name" required/>
+                </div>
+                <label for="email">Email </label>
+                <div class="email">
+                    <input type="email" id="email" name="email" required/>
+                </div>
+                <label for="message">What are you looking for in your bouquet? Please include price range, preferred size, and any requested flowers.</label>
+                <div class="message">
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                <button class="submit" type="submit">SUBMIT</button>
+                    <p id="form-status"></p>
+            </form>
+        </div>
+
+        <footer>
+            <div class="leftside">
+                <h4>Bouquets by Abigail</h4>
+            </div>
+            <div class="rightside">
+                <img src="../images/logo.png" alt="Logo" class="logo">
+            </div>
+        </footer>
+    </div>
+    </body>

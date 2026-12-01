@@ -1,0 +1,316 @@
+nav{
+    background-color: #CFE7DA;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.left-side{
+    background-color: #CFE7DA;
+}
+
+.left-side img{
+    width: 100%;
+    max-height: 75px;
+}
+
+.right-side{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+}
+
+.navbar{
+    list-style-type: none;
+    background-color: #CFE7DA;
+    text-align: right;
+}
+
+.navbar li{
+    display: inline-block;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.navbar li a{
+    text-decoration: none;
+    color: #000;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    padding: 20px;
+}
+
+.navbar li a:hover, a:focus{
+    background-color: #366D50;
+    color: #FDFDFD;
+    border: solid 5px #FDFDFD;
+}
+
+.hero img{
+    width: 100%;
+}
+
+.title h1{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    font-size: 50px;
+    color: #366D50;
+    margin-bottom: 0px;
+}
+
+.title h3{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: 20px;
+    color: #B2D9C3;
+    margin-top: 5px;
+    margin-bottom: 100px;
+}
+
+@media (min-width: 768px) {
+    .mainpage{
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "hero title";
+    }
+    .hero{
+        grid-area: hero;
+    }
+    .hero img{
+        width: 100%;
+    }
+
+    .title{
+        grid-area: title;
+        align-content: center;
+        justify-content: center;
+        padding: 25px;
+    }
+} 
+
+
+footer{
+    background-color: #CFE7DA;
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+footer img{
+    width: 100%;
+    max-height: 50px;
+}
+
+footer h2{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+}
+
+.contactbackground{
+    background-image: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+
+}
+
+.formcontainer{
+    background-color: #FDFDFD;
+    align-items: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 8%;
+    margin-bottom: 8%;
+    border-radius: 5px;
+    border: solid 5px #C4B2D9;
+    padding: 10px;
+}
+
+.formcontainer h1{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: 50px;
+    color: #50366D;
+    margin-bottom: 8px;
+}
+
+.formcontainer p{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    color: #000000;
+    margin-bottom: 8px;
+}
+
+.formcontainer label{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 500;
+    text-align: left;
+    color: #000000;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.name input, .email input, .message textarea{
+    width: 100%;
+    border: 2px solid #50366D;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+.name input, .email input{
+    min-height: 30px;
+}
+
+.message textarea{
+    min-height: 100px;
+}
+
+button{
+    display: block;
+    margin: auto;
+    background-color: #CFE7DA;
+    color: #000000;
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 300;
+    font-size: 20px;
+    border: solid 3px #366D50;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover, button:focus{
+    background-color: #366D50;
+    color: #FDFDFD;
+    border:solid, 3px #CFE7DA;
+}
+
+.content{
+    padding: 5px;
+}
+.content h2{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: 33px;
+    color:#366D50;
+    margin-bottom: 0px;
+}
+
+.content p{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    color: #000000;
+    font-size: 18px;
+    margin-top: 5px;
+    margin-bottom: 2px;
+}
+
+.smalltext p{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    font-size: 15px;
+    color: #000000;
+}
+
+.optionsgrid{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    grid-template-areas:  
+        "imagesmall"
+        "descriptionsmall"
+        "imagemedium"
+        "descriptionmedium"
+        "imagelarge"
+        "descriptionlarge";
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.imagesmall{
+    display: grid;
+    grid-area: imagesmall;
+    justify-items: center;
+}
+
+.descriptionsmall{
+    grid-area: descriptionsmall;
+}
+
+.imagemedium{
+    display: grid;
+    grid-area: imagemedium;
+    justify-items: center;
+}
+
+.descriptionmedium{
+    grid-area: descriptionmedium;
+}
+
+.imagelarge{
+    display: grid;
+    grid-area: imagelarge;
+    justify-items: center;
+}
+
+.descriptionlarge{
+    grid-area: descriptionlarge;
+    margin-bottom: 30px;
+}
+
+.imagesmall img, .imagemedium img, .imagelarge img{
+    width: 80%;
+}
+
+.descriptionsmall, .descriptionmedium, .descriptionlarge{
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    border-top: solid 3px #B2D9C3;
+    border-bottom: solid 3px #B2D9C3;
+    padding: 10px;
+}
+.descriptionsmall h3, .descriptionmedium h3, .descriptionlarge h3{
+    font-family: "IBM Plex Serif", serif;
+    font-weight: 700;
+    text-align: center;
+    font-size: 25px;
+    color: #50366D;
+    margin-bottom: 5px;
+}
+
+.descriptionsmall p, .descriptionmedium p, .descriptionlarge p{
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 300;
+    text-align: center;
+    color: #000000;
+    font-size: 18px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+@media (min-width: 768px) {
+    .optionsgrid{
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        grid-template-areas:  
+            "imagesmall descriptionsmall"
+            "imagemedium descriptionmedium"
+            "imagelarge descriptionlarge";
+    }
+
+    .descriptionsmall, .descriptionmedium, .descriptionlarge{
+        width: 80%;
+        margin: auto;
+    }
+}
